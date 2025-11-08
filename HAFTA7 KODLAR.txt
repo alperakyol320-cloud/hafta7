@@ -1,0 +1,2 @@
+
+INNER JOIN [sales] [order items] ON [sales] [order items]. [product id]-[production], [stocks] [product id];
